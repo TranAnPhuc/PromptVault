@@ -1,0 +1,6 @@
+{
+  "dotnet.defaultSolution": "backend.slnx",
+  "editor.formatOnSave": true,
+  "files.autoSave": "onFocusChange",
+  "editor.fontSize": 15
+}
